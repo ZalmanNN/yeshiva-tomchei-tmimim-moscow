@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ешива Томхей Тмимим Любавич Москва</title>
+    <meta
+      name="description"
+      content="Сайт ешивы Томхей Тмимим Любавич Москва: традиция Хабад, изучение Торы, Талмуда, Шулхан Аруха и хасидизма."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alice&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ешива Томхей Тмимим">
+        <img src="assets/logo.jpeg" alt="Логотип Ешивы Томхей Тмимим Любавич Москва" />
+        <span>
+          <strong>Томхей Тмимим</strong>
+          <small>Любавич Москва</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#about">О ешиве</a>
+        <a href="#learning">Учёба</a>
+        <a href="#life">Жизнь</a>
+        <a href="#admission">Поступление</a>
+        <a class="nav-cta" href="#contact">Связаться</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero reveal is-visible">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="book book-one"></div>
+          <div class="book book-two"></div>
+          <div class="book book-three"></div>
+          <div class="light-panel"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Московская ешива сети Хабад-Любавич</p>
+          <h1>Ешива Томхей Тмимим Любавич Москва</h1>
+          <p class="hero-copy">
+            Дом учения, где открытая Тора и хасидут изучаются как единая основа
+            цельной еврейской жизни, характера и служения общине.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#admission">Узнать о поступлении</a>
+            <a class="button secondary" href="#learning">Посмотреть программу</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Ключевые факты">
+          <img src="assets/logo.jpeg" alt="" />
+          <div>
+            <span class="stat">1897</span>
+            <p>год основания первой ешивы «Томхей Тмимим» в Любавичах.</p>
+          </div>
+          <div>
+            <span class="stat">1987</span>
+            <p>год основания московской ветви, по данным профильных публикаций.</p>
+          </div>
+          <div>
+            <span class="stat">Софрино</span>
+            <p>нынешний подмосковный кампус взрослой ешивы.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="jewish-live reveal" aria-labelledby="jewish-live-title">
+        <div class="live-head">
+          <div>
+            <p class="section-label">Сегодня</p>
+            <h2 id="jewish-live-title">Еврейский календарь Москвы</h2>
+          </div>
+          <p>
+            Данные обновляются автоматически по Москве: еврейская дата,
+            ближайшее зажигание свечей и недельная глава.
+          </p>
+        </div>
+
+        <div class="live-grid" data-calendar-widget>
+          <article class="live-card date-card">
+            <span class="live-kicker">Еврейская дата</span>
+            <strong data-hebrew-date-ru>Загрузка...</strong>
+            <bdi data-hebrew-date>Проверяем дату</bdi>
+            <small data-gregorian-date>Проверяем текущую дату</small>
+          </article>
+          <article class="live-card candle-card">
+            <span class="live-kicker">Зажигание свечей</span>
+            <strong data-candle-time>Загрузка...</strong>
+            <small data-candle-date>Москва, Europe/Moscow</small>
+          </article>
+          <article class="live-card parsha-card">
+            <span class="live-kicker">Недельная глава</span>
+            <strong data-parsha>Загрузка...</strong>
+            <small data-parsha-hebrew>פרשת השבוע</small>
+          </article>
+        </div>
+
+        <div class="live-meta">
+          <span data-calendar-status>Соединяемся с календарём...</span>
+          <a href="https://www.hebcal.com/" target="_blank" rel="noreferrer">Hebcal</a>
+        </div>
+      </section>
+
+      <section class="intro-band reveal" id="about">
+        <div>
+          <p class="section-label">Традиция</p>
+          <h2>«Томхей Тмимим» означает поддержку цельных</h2>
+        </div>
+        <p>
+          Ешивы этой сети выросли из духовной школы Хабада. Их особенность:
+          вместе с Талмудом, Галахой и классическими источниками ученики глубоко
+          изучают хасидскую философию, чтобы знание становилось внутренней
+          работой и ответственностью.
+        </p>
+      </section>
+
+      <section class="feature-grid reveal">
+        <article>
+          <span>01</span>
+          <h3>Глубина источников</h3>
+          <p>
+            Гемара, Раши, Тосафот, Шулхан Арух и труды хасидизма изучаются в
+            живом ритме бейт-мидраша: урок, хаврута, повторение и обсуждение.
+          </p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Характер томима</h3>
+          <p>
+            Учёба направлена не только на эрудицию, но и на цельность: дисциплину,
+            уважение к ближнему, ясность в молитве и готовность помогать общине.
+          </p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Московская община</h3>
+          <p>
+            Ешива связана с широкой еврейской жизнью Москвы и Подмосковья:
+            шаббатоны, фарбренгены, праздники, гостевые уроки и образовательные
+            программы.
+          </p>
+        </article>
+      </section>
+
+      <section class="learning reveal" id="learning">
+        <div class="section-head">
+          <p class="section-label">Учёба</p>
+          <h2>Плотный день, ясная структура, личная работа</h2>
+        </div>
+
+        <div class="learning-layout">
+          <div class="schedule">
+            <div class="schedule-row">
+              <time>07:30</time>
+              <span>Хасидут и подготовка к молитве</span>
+            </div>
+            <div class="schedule-row">
+              <time>09:00</time>
+              <span>Шахарит и завтрак</span>
+            </div>
+            <div class="schedule-row">
+              <time>10:30</time>
+              <span>Гемара: урок и самостоятельная хаврута</span>
+            </div>
+            <div class="schedule-row">
+              <time>15:30</time>
+              <span>Галаха, Шулхан Арух, практические темы</span>
+            </div>
+            <div class="schedule-row">
+              <time>20:00</time>
+              <span>Вечерний седер, повторение, фарбренген по датам</span>
+            </div>
+          </div>
+
+          <div class="program-card">
+            <h3>Направления</h3>
+            <ul>
+              <li>Талмуд и классические комментарии</li>
+              <li>Галаха и ежедневная практика</li>
+              <li>Хасидут Хабад и маамарим Ребеим</li>
+              <li>Иврит, арамейский и навыки самостоятельного разбора</li>
+              <li>Подготовка к общинному служению и преподаванию</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-band reveal">
+        <blockquote>
+          «Главная задача ешивы — не просто передать знания, а воспитать человека,
+          для которого Тора становится способом думать, говорить и действовать».
+        </blockquote>
+      </section>
+
+      <section class="life reveal" id="life">
+        <div class="section-head">
+          <p class="section-label">Жизнь ешивы</p>
+          <h2>Кампус, община и атмосфера бейт-мидраша</h2>
+        </div>
+
+        <div class="life-grid">
+          <article class="wide">
+            <h3>Софрино</h3>
+            <p>
+              По открытым источникам, взрослая ешива «Томхей Тмимим» располагается
+              в посёлке Софрино Московской области. Формат кампуса помогает
+              ученикам жить в учебном ритме без лишней суеты.
+            </p>
+          </article>
+          <article>
+            <h3>Шаббатоны</h3>
+            <p>Гости, молодёжные группы и выпускники собираются для молитвы, трапез и уроков.</p>
+          </article>
+          <article>
+            <h3>Фарбренгены</h3>
+            <p>Хасидские даты становятся временем разговора, нигуним и внутреннего обновления.</p>
+          </article>
+          <article>
+            <h3>Наставники</h3>
+            <p>Ученика сопровождают преподаватели, машпиим и старшие товарищи по учёбе.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="admission reveal" id="admission">
+        <div class="admission-copy">
+          <p class="section-label">Поступление</p>
+          <h2>Для юношей, которые хотят войти в серьёзную еврейскую учёбу</h2>
+          <p>
+            Первый шаг — личная беседа: важно понять уровень подготовки, мотивацию,
+            знание языка источников и готовность к режиму ешивы. Даже если опыт
+            пока небольшой, решающими часто становятся постоянство и желание расти.
+          </p>
+        </div>
+        <div class="steps">
+          <div><span>1</span><p>Оставить заявку или написать координатору</p></div>
+          <div><span>2</span><p>Пройти знакомство и обсудить уровень подготовки</p></div>
+          <div><span>3</span><p>Согласовать пробный период или дату начала учёбы</p></div>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact">
+        <div>
+          <p class="section-label">Контакты</p>
+          <h2>Свяжитесь с ешивой</h2>
+          <p>
+            В открытых источниках встречаются страницы ешивы в соцсетях и справочниках.
+            Для публичной версии сайта сюда можно добавить точный телефон, Telegram,
+            WhatsApp и форму заявки после подтверждения актуальных контактов.
+          </p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Ваше имя" />
+          </label>
+          <label>
+            Телефон или Telegram
+            <input type="text" name="contact" placeholder="+7 или @username" />
+          </label>
+          <label>
+            Сообщение
+            <textarea name="message" rows="4" placeholder="Расскажите, что хотели бы узнать"></textarea>
+          </label>
+          <button class="button primary" type="submit">Подготовить заявку</button>
+          <p class="form-note">Форма демонстрационная: отправку можно подключить к почте, Telegram или CRM.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Ешива Томхей Тмимим Любавич Москва</strong>
+        <p>Тора. Хасидут. Цельность. Ответственность.</p>
+      </div>
+      <div class="sources">
+        <span>Источники:</span>
+        <a href="https://jewishmagazine.ru/articles/community/ravvin-za-partoy/">Jewish Magazine</a>
+        <a href="https://stmegi.com/posts/94841/v-podmoskove-otkrylsya-zhiloy-korpus-eshivy-tomkhey-tmimim/">STMEGI</a>
+        <a href="https://www.interfax-religion.ru/?act=news&div=68104">Интерфакс-Религия</a>
+        <a href="https://mjcc.ru/news/v-lyubavichah-otmetili-120-letie-so-dnya-osnovaniya-pervoy-eshivyi-tomhey-tmimim/">МЕОЦ</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
